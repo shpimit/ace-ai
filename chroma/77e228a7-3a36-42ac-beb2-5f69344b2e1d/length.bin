@@ -1,0 +1,1 @@
+invalid type: string "보안 기능\n\n1. Rate Limiting (요청 제한)\n\ngraph TD\n    A[사용자 요청] --> B[IP 주소 확인]\n    B --> C{일반 요청 제한<br/>100회/분}\n    C -->|초과| D[429 Too Many Requests]\n    C -->|통과| E{로그인 요청?}\n    E -->|Yes| F{로그인 제한<br/>5회/분}\n    F -->|초과| G[로그인 차단]\n    F -->|통과| H[요청 처리]\n 지원 

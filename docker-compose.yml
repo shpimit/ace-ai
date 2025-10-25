@@ -1,0 +1,14 @@
+version: "3.13"
+
+services:
+  web:
+    build: .
+    container_name: ace-ai-app
+    command: uv run uvicorn src.main:app --host 0.0.0.0 --port 3000 --reload
+    ports:
+      - "3000:3000"
+    volumes:
+      - .:/app
+    environment:
+      - PYTHONUNBUFFERED=1
+    working_dir: /app
